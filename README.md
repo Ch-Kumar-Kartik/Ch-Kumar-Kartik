@@ -90,19 +90,19 @@
 ```text
 Programming Languages:
 ──────────────────────
-JavaScript                       7 hrs 49 mins       █████████████████░░░░░░░░   69.00 % 
-Other                            1 hr 6 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   09.74 % 
-JSON                             48 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.18 % 
+JavaScript                       7 hrs 49 mins       ██████████████░░░░░░░░░░░   57.08 % 
+TypeScript                       2 hrs 3 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.07 % 
+Other                            1 hr 6 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   08.06 % 
 
 Editors:
 ────────
-Cursor                           8 hrs 20 mins       ██████████████████░░░░░░░   73.62 % 
-Claude Code                      1 hr 43 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.25 % 
-Cursor Agent                     1 hr 15 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.12 % 
+Cursor                           10 hrs 42 mins      ████████████████████░░░░░   78.18 % 
+Claude Code                      1 hr 43 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.62 % 
+Cursor Agent                     1 hr 15 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.20 % 
 
 Operating System:
 ─────────────────
-Linux                            11 hrs 19 mins      █████████████████████████   100.00 % 
+Linux                            13 hrs 41 mins      █████████████████████████   100.00 % 
 ```
 
 
