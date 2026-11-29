@@ -87,24 +87,6 @@
 #### some other cool analytics for this week :
 
 <!--START_SECTION:waka-->
-```text
-Programming Languages:
-──────────────────────
-JavaScript                       7 hrs 49 mins       ██████████████░░░░░░░░░░░   57.08 % 
-TypeScript                       2 hrs 3 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.07 % 
-Other                            1 hr 6 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   08.06 % 
-
-Editors:
-────────
-Cursor                           10 hrs 42 mins      ████████████████████░░░░░   78.18 % 
-Claude Code                      1 hr 43 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.62 % 
-Cursor Agent                     1 hr 15 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.20 % 
-
-Operating System:
-─────────────────
-Linux                            13 hrs 41 mins      █████████████████████████   100.00 % 
-```
-
 
 <!--END_SECTION:waka-->
 
