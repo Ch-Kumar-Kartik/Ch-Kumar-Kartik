@@ -90,19 +90,19 @@
 ```text
 Programming Languages:
 ──────────────────────
-TypeScript                       4 hrs 32 mins       █████████░░░░░░░░░░░░░░░░   35.75 % 
-JavaScript                       4 hrs 15 mins       ████████░░░░░░░░░░░░░░░░░   33.54 % 
-Markdown                         1 hr                ██░░░░░░░░░░░░░░░░░░░░░░░   08.00 % 
+TypeScript                       5 hrs 9 mins        ███████████████░░░░░░░░░░   58.18 % 
+JavaScript                       1 hr 41 mins        █████░░░░░░░░░░░░░░░░░░░░   19.04 % 
+Markdown                         31 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.91 % 
 
 Editors:
 ────────
-Cursor                           9 hrs 29 mins       ███████████████████░░░░░░   74.70 % 
-Claude Code                      1 hr 57 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.37 % 
-Cursor Agent                     1 hr 15 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.93 % 
+Cursor                           7 hrs 3 mins        ████████████████████░░░░░   79.73 % 
+Cursor Agent                     57 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.86 % 
+Claude Code                      50 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.41 % 
 
 Operating System:
 ─────────────────
-Linux                            12 hrs 42 mins      █████████████████████████   100.00 % 
+Linux                            8 hrs 51 mins       █████████████████████████   100.00 % 
 ```
 
 
