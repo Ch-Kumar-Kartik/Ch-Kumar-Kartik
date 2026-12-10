@@ -90,15 +90,15 @@
 ```text
 Programming Languages:
 ──────────────────────
-TypeScript                       5 mins              █████████████████████████   100.00 % 
+No Activity Tracked This Week
 
 Editors:
 ────────
-Cursor                           5 mins              █████████████████████████   100.00 % 
+No Activity Tracked This Week
 
 Operating System:
 ─────────────────
-Linux                            5 mins              █████████████████████████   100.00 % 
+No Activity Tracked This Week
 ```
 
 
