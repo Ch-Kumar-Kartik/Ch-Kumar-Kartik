@@ -90,15 +90,18 @@
 ```text
 Programming Languages:
 ──────────────────────
-No Activity Tracked This Week
+Markdown                         1 hr 18 mins        ███████████████████░░░░░░   76.23 % 
+Python                           13 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.25 % 
+Text                             6 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.22 % 
 
 Editors:
 ────────
-No Activity Tracked This Week
+Claude Code                      1 hr 27 mins        █████████████████████░░░░   84.89 % 
+Cursor                           15 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.11 % 
 
 Operating System:
 ─────────────────
-No Activity Tracked This Week
+Linux                            1 hr 42 mins        █████████████████████████   100.00 % 
 ```
 
 
