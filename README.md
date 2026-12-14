@@ -87,6 +87,23 @@
 #### some other cool analytics for this week :
 
 <!--START_SECTION:waka-->
+```text
+Programming Languages:
+──────────────────────
+Other                            2 hrs 46 mins       ██████████████░░░░░░░░░░░   57.62 % 
+Markdown                         1 hr 33 mins        ████████░░░░░░░░░░░░░░░░░   32.29 % 
+Text                             13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.71 % 
+
+Editors:
+────────
+Claude Code                      4 hrs 28 mins       ███████████████████████░░   92.60 % 
+Cursor                           21 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.40 % 
+
+Operating System:
+─────────────────
+Linux                            4 hrs 49 mins       █████████████████████████   100.00 % 
+```
+
 
 <!--END_SECTION:waka-->
 
